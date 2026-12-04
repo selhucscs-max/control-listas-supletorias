@@ -1,30 +1,6 @@
 {
  "eventos": [
   {
-   "id": "2eqhofmb46l7kfonsovdb1n3su",
-   "titulo": "FEA Medicina Nuclear_Publicación Bases",
-   "inicio": "2026-08-05",
-   "fin": "2026-08-06"
-  },
-  {
-   "id": "34pfrs4pe1p2eaa4alncnn8q4c",
-   "titulo": "FEA Radiodiagnóstico_Publicación Bases",
-   "inicio": "2026-08-05",
-   "fin": "2026-08-06"
-  },
-  {
-   "id": "4s9c8aebv20e1836u8tp78u7st",
-   "titulo": "FEA Ostetricia y Ginecología_Publicación Bases",
-   "inicio": "2026-08-05",
-   "fin": "2026-08-06"
-  },
-  {
-   "id": "5cgs2m77a0vdkm7a67l8un0n9i",
-   "titulo": "FEA Geriatría_Publicación Bases",
-   "inicio": "2026-08-05",
-   "fin": "2026-08-06"
-  },
-  {
    "id": "0r3qc9lq5c4t9lq59eflmip044",
    "titulo": "FEA Geriatría - (Plazo de presentación de solicitudes)",
    "inicio": "2026-08-06",
