@@ -1,42 +1,6 @@
 {
  "eventos": [
   {
-   "id": "0r3qc9lq5c4t9lq59eflmip044",
-   "titulo": "FEA Geriatría - (Plazo de presentación de solicitudes)",
-   "inicio": "2026-08-06",
-   "fin": "2026-08-13"
-  },
-  {
-   "id": "0vh1ggc8vhcuuqg1tg3bu2c0ln",
-   "titulo": "FEA Obstetricia y Ginecología - (Plazo de presentación de solicitudes)",
-   "inicio": "2026-08-06",
-   "fin": "2026-08-13"
-  },
-  {
-   "id": "1glrc4jps8s7vufo5ek731kan3",
-   "titulo": "FEA Radiodiagnóstico - (Plazo de presentación de solicitudes)",
-   "inicio": "2026-08-06",
-   "fin": "2026-08-13"
-  },
-  {
-   "id": "35t44jrrt63j4k8v4facokpg9v",
-   "titulo": "FEA Medicina Nuclear - (Plazo de presentación de solicitudes)",
-   "inicio": "2026-08-06",
-   "fin": "2026-08-13"
-  },
-  {
-   "id": "0i48003e0f6q0l39ph8msbmr3a",
-   "titulo": "TE Anatomía Patológica_Publicación Bases",
-   "inicio": "2026-08-12",
-   "fin": "2026-08-13"
-  },
-  {
-   "id": "1st36jafjoaf7tfjfvenp13dg5",
-   "titulo": "FEA Radiofarmacia_Publicación Bases",
-   "inicio": "2026-08-12",
-   "fin": "2026-08-13"
-  },
-  {
    "id": "07poice848aq8qg18c3fcid0fu",
    "titulo": "FEA Radiofarmacia - (Plazo de presentación de solicitudes)",
    "inicio": "2026-08-13",
@@ -566,10 +530,41 @@
    "fin": "2026-12-15"
   },
   {
+   "id": "4gs7e6487ud270gn74osipggp2",
+   "titulo": "FEA NUEMOLOGÍA_Publicación Bases",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-15"
+  },
+  {
+   "id": "5qkjscp45igebojtbqutpqu280",
+   "titulo": "AUX ENFERMERÍA _Publicación Bases",
+   "inicio": "2026-12-14",
+   "fin": "2026-12-15"
+  },
+  {
+   "id": "0k471cgabdv7pegrrtbskgo3fs",
+   "titulo": "FEA NEUMOLOGÍA - (Plazo de presentación de solicitudes)",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-22"
+  },
+  {
+   "id": "5e6g1lniuldi4d7enjbgqb2lue",
+   "titulo": "AUX ENFERMERÍA - (Plazo de presentación de solicitudes)",
+   "inicio": "2026-12-15",
+   "fin": "2026-12-19"
+  },
+  {
    "id": "7at2eph1d9j7us1oai249d97p4",
    "titulo": "TTM INFORMÁTICA - (Plazo de presentación de solicitudes)",
    "inicio": "2026-12-15",
    "fin": "2026-12-30"
+  },
+  {
+   "id": "3k124qdocgtkuv17c8q47ijaqg",
+   "titulo": "2ª Sesión - TE ELECTROMEDICINA",
+   "inicio": "2026-12-16",
+   "hora": "11:30",
+   "fin": "2026-12-17"
   },
   {
    "id": "53i9mm1lujgdso7lrjf8gi71qd_20270101",
